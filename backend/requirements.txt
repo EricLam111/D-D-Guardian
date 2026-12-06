@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-multipart
+httpx
+openai
+google-genai
+pypdfium2
+pillow
+reportlab
+pytest

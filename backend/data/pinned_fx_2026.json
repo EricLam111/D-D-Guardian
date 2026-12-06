@@ -1,0 +1,10 @@
+{
+  "pinned_date": "2026-12-01",
+  "base_currency": "USD",
+  "rates_to_usd": {
+    "USD": "1.0000",
+    "EUR": "1.0800",
+    "GBP": "1.2700",
+    "HKD": "0.1280"
+  }
+}

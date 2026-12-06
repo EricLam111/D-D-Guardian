@@ -1,0 +1,23 @@
+[project]
+name = "dd-guardian-backend"
+version = "0.1.0"
+description = "D&D Guardian — Deterministic Demurrage & Detention Shield, Evidence Locker & Dispute Agent"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi",
+    "uvicorn[standard]",
+    "pydantic",
+    "pydantic-settings",
+    "python-multipart",
+    "httpx",
+    "openai",
+    "google-genai",
+    "pypdfium2",
+    "pillow",
+    "reportlab",
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

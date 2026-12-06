@@ -1,0 +1,23 @@
+# Python
+backend/.venv/
+**/__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+backend/.env
+
+# Generated SQLite demo database & storage (recreated by reset-demo.ps1 or startup)
+backend/data/dd_guardian.db*
+backend/data/storage/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+frontend/playwright-report/
+*.tsbuildinfo
+
+# OS / Editor / Logs
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,55 @@
+@import "tailwindcss";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+
+@theme {
+  --font-sans: "IBM Plex Sans", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", Consolas, monospace;
+
+  --color-canvas: #eef2f6;
+  --color-manifest: #ffffff;
+  --color-sunken: #e2e8f0;
+  --color-hull: #0c1b2a;
+  --color-hull-muted: #475569;
+  --color-buoy: #c84b11;
+  --color-buoy-soft: #fff1eb;
+  --color-petrol: #0d5c63;
+  --color-petrol-soft: #e6f4f4;
+  --color-ochre: #9a6700;
+  --color-ochre-soft: #fef6e0;
+  --color-rule: #cbd5e1;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-hull);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  :focus-visible {
+    outline: 2px solid #0d5c63;
+    outline-offset: 2px;
+  }
+
+  dialog::backdrop {
+    background: rgba(12, 27, 42, 0.55);
+    backdrop-filter: blur(2px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
